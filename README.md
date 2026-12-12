@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-board-dark.svg">
-  <img alt="DEBJIT DHAL, DevOps &amp; Cloud Engineer: Tech Savvy | Creative | Innovative. A split-flap departures board that clatters into place, spelling the name and listing departures to finopsguard-gitops, pulseops-3tier, datawatch-extension, fitpilot. Now boarding: Building FinOpsGuard (K8s Cost/Carbon GitOps) &amp; PulseOps (3-Tier Monitor)" src="./assets/departures-board-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-board-dark-v2.svg">
+  <img alt="DEBJIT DHAL, DevOps &amp; Cloud Engineer: Tech Savvy | Creative | Innovative. A split-flap departures board that clatters into place, spelling the name and listing departures to finopsguard-gitops, pulseops-3tier, datawatch-extension, fitpilot. Now boarding: Building FinOpsGuard (K8s Cost/Carbon GitOps) &amp; PulseOps (3-Tier Monitor)" src="./assets/departures-board-light-v2.svg" width="100%">
 </picture>
 </p>
 
@@ -16,8 +16,8 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-timetable-dark.svg">
-  <img alt="Timetable: average contributions per weekday over the last year, busiest on Saturdays (0.2 a day). 18 contributions, 6 active days, longest streak 2 days, 0 stars, 0 followers, on GitHub since 2019." src="./assets/departures-timetable-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-timetable-dark-v2.svg">
+  <img alt="Timetable: average contributions per weekday over the last year, busiest on Saturdays (0.2 a day). 18 contributions, 6 active days, longest streak 2 days, 0 stars, 0 followers, on GitHub since 2019." src="./assets/departures-timetable-light-v2.svg" width="100%">
 </picture>
 </p>
 
@@ -54,7 +54,7 @@
 
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-final-dark.svg">
-  <img alt="Final call: Thanks for stopping by." src="./assets/departures-final-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-final-dark-v2.svg">
+  <img alt="Final call: Thanks for stopping by." src="./assets/departures-final-light-v2.svg" width="100%">
 </picture>
 </p>
