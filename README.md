@@ -1,23 +1,23 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-board-dark.svg">
-  <img alt="DEBJIT DHAL, DevOps &amp; Cloud Engineer: Tech Savvy | Creative | Innovative. A split-flap departures board that clatters into place, spelling the name and listing departures to datawatch-extension, fitpilot, django-todo-cicd, dev-devops-nginx-demo. Now boarding: Shipping DataWatch &amp; FitPilot while automating AWS &amp; DevOps workflows" src="./assets/departures-board-light.svg" width="100%">
+  <img alt="DEBJIT DHAL, DevOps &amp; Cloud Engineer: Tech Savvy | Creative | Innovative. A split-flap departures board that clatters into place, spelling the name and listing departures to finopsguard-gitops, pulseops-3tier, datawatch-extension, fitpilot. Now boarding: Building FinOpsGuard (K8s Cost/Carbon GitOps) &amp; PulseOps (3-Tier Monitor)" src="./assets/departures-board-light.svg" width="100%">
 </picture>
 </p>
 
 <p align="center"><b>DEBJIT DHAL</b> · DevOps &amp; Cloud Engineer<br>Tech Savvy | Creative | Innovative</p>
 <p align="center"><a href="mailto:debjitdhal98@gmail.com"><img src="./assets/links/email.svg" alt="debjitdhal98@gmail.com" height="28"></a> <a href="https://x.com/DEBJIT_TECHGEEK"><img src="./assets/links/x.svg" alt="X" height="28"></a> <a href="https://www.linkedin.com/in/debjitdhal/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://www.instagram.com/devjeetdetroid44/"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://www.youtube.com/@techany"><img src="./assets/links/youtube.svg" alt="YouTube" height="28"></a> <a href="https://codepen.io/debjittech"><img src="./assets/links/codepen.svg" alt="CodePen" height="28"></a></p>
 
-**Itinerary.** Passionate DevOps Engineer from India building reliable cloud infrastructure, CI/CD pipelines, and developer tooling across AWS, Docker, Kubernetes, and modern web tech.
+**Itinerary.** Passionate DevOps & Cloud Engineer from India building GitOps pipelines, Kubernetes FinOps/GreenOps tooling, 3-tier observability systems, and cloud-native infrastructure across AWS, Terraform, ArgoCD, Docker, and CI/CD.
 
-**Now boarding:** Shipping DataWatch & FitPilot while automating AWS & DevOps workflows
+**Now boarding:** Building FinOpsGuard (K8s Cost/Carbon GitOps) & PulseOps (3-Tier Monitor)
 
 #### Timetable
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/departures-timetable-dark.svg">
-  <img alt="Timetable: average contributions per weekday over the last year, busiest on Sundays (0.1 a day). 10 contributions, 5 active days, longest streak 2 days, 0 stars, 0 followers, on GitHub since 2019." src="./assets/departures-timetable-light.svg" width="100%">
+  <img alt="Timetable: average contributions per weekday over the last year, busiest on Saturdays (0.2 a day). 18 contributions, 6 active days, longest streak 2 days, 0 stars, 0 followers, on GitHub since 2019." src="./assets/departures-timetable-light.svg" width="100%">
 </picture>
 </p>
 
@@ -34,12 +34,23 @@
 
 #### Departures
 
-- `DD101` **[datawatch-extension](https://github.com/DEBJITTECH/datawatch-extension)** · DataWatch: Manifest V3 browser extension that tracks internet data consumption per website, per day and per billing cycle, with cap alerts.  
-- `DD102` **[fitpilot](https://github.com/DEBJITTECH/fitpilot)** · Website for Fitness   
+- `DD101` **[finopsguard-gitops](https://github.com/DEBJITTECH/finopsguard-gitops)** · FinOpsGuard: AI Kubernetes Cost, Carbon & Right-Sizing GitOps Copilot (Terraform, EKS, ArgoCD, Gateway API, Prometheus)  
+  <sub>JavaScript</sub>
+- `DD102` **[pulseops-3tier](https://github.com/DEBJITTECH/pulseops-3tier)** · PulseOps: Real-time 3-tier DevOps service health and incident monitor (Nginx, Node.js SSE, PostgreSQL)  
+  <sub>JavaScript</sub>
+- `DD103` **[datawatch-extension](https://github.com/DEBJITTECH/datawatch-extension)** · DataWatch: Manifest V3 browser extension that tracks internet data consumption per website, per day and per billing cycle, with cap alerts.  
+- `DD104` **[fitpilot](https://github.com/DEBJITTECH/fitpilot)** · Website for Fitness   
   <sub>HTML</sub>
-- `DD103` **[django-todo-cicd](https://github.com/DEBJITTECH/django-todo-cicd)** · Practice Django Repo  
-  <sub>Python</sub>
-- `DD104` **[dev-devops-nginx-demo](https://github.com/DEBJITTECH/dev-devops-nginx-demo)**  
+
+#### Project Highlights
+
+| Project | Focus | Key Engineering & DevOps Highlights |
+| :--- | :--- | :--- |
+| **[finopsguard-gitops](https://github.com/DEBJITTECH/finopsguard-gitops)** | Kubernetes FinOps & GreenOps | AI-assisted cost, regional carbon (`kgCO2e`), & right-sizing GitOps copilot with **Terraform (VPC + EKS)**, **ArgoCD (`ignoreDifferences`)**, **Envoy Gateway API**, **HPA**, **NetworkPolicy**, **Ollama**, and **Prometheus** `/metrics`. |
+| **[pulseops-3tier](https://github.com/DEBJITTECH/pulseops-3tier)** | 3-Tier Real-Time Observability | **Nginx** (non-root) → **Node.js SSE** → **PostgreSQL 16** (`internal: true` network), featuring live HTTP/TCP probing, inline latency sparklines, auto-incident creation & auto-recovery, and CI/CD smoke tests. |
+| **[datawatch-extension](https://github.com/DEBJITTECH/datawatch-extension)** | Browser Telemetry | Manifest V3 browser extension tracking per-website, daily, and billing-cycle internet data usage with configurable cap alerts. |
+| **[fitpilot](https://github.com/DEBJITTECH/fitpilot)** | Web Application | Interactive fitness web application with responsive frontend design. |
+| **[django-todo-cicd](https://github.com/DEBJITTECH/django-todo-cicd)** & **[dev-devops-nginx-demo](https://github.com/DEBJITTECH/dev-devops-nginx-demo)** | CI/CD & DevOps Labs | Practical CI/CD pipelines, Nginx reverse proxy configurations, and containerized deployment workflows. |
 
 <p align="center">
 <picture>
